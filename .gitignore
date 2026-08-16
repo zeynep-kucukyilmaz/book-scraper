@@ -1,0 +1,9 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+venv/
+.env
+
+# Data exports (isteğe bağlı; örnek CSV kalabilir veya yoksayılabilir)
